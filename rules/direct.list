@@ -1,5 +1,5 @@
 # 来源：sr_direct_list.module
-# 生成时间：12/2/2026, 7:43:12 PM
+# 生成时间：12/3/2026, 11:17:57 PM
 # 格式：Clash 标准规则（同 Loyalsoldier/clash-rules）
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -36682,6 +36682,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -41675,6 +41676,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -79892,6 +79894,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -103758,6 +103761,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com

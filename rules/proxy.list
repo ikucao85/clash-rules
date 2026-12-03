@@ -1,5 +1,5 @@
 # 来源：sr_proxy_list.module
-# 生成时间：12/2/2026, 7:43:12 PM
+# 生成时间：12/3/2026, 11:17:57 PM
 # 格式：Clash 标准规则（同 Loyalsoldier/clash-rules）
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
@@ -24551,6 +24551,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,victimsofcommunism.org
 DOMAIN-SUFFIX,vid.me
 DOMAIN-SUFFIX,vidble.com
@@ -26794,6 +26795,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw
