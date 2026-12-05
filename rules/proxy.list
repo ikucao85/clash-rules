@@ -1,5 +1,5 @@
 # 来源：sr_proxy_list.module
-# 生成时间：12/4/2026, 12:31:25 PM
+# 生成时间：12/5/2026, 5:40:39 AM
 # 格式：Clash 标准规则（同 Loyalsoldier/clash-rules）
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
@@ -18375,6 +18375,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapiplatform.com
 DOMAIN-SUFFIX,openapiservice.com
@@ -20025,6 +20026,7 @@ DOMAIN-SUFFIX,qcmod.xyz
 DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qdiehzz7.me
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qianbai.tw
@@ -21081,6 +21083,7 @@ DOMAIN-SUFFIX,seaporn.org
 DOMAIN-SUFFIX,search.aol.com
 DOMAIN-SUFFIX,search.com
 DOMAIN-SUFFIX,search.xxx
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searx.me
 DOMAIN-SUFFIX,seasidestory.tokyo
@@ -25244,6 +25247,7 @@ DOMAIN-SUFFIX,waa.tw
 DOMAIN-SUFFIX,waccas.com
 DOMAIN-SUFFIX,wadax.ne.jp
 DOMAIN-SUFFIX,waffle1999.com
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,waildberies.ru
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,waisongcha.com
@@ -26223,6 +26227,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sjqr38j.com
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--tkry91n.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--ubt498knmf.com
