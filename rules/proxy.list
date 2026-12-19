@@ -1,5 +1,5 @@
 # 来源：sr_proxy_list.module
-# 生成时间：12/18/2026, 3:39:01 AM
+# 生成时间：12/19/2026, 3:33:34 AM
 # 格式：Clash 标准规则（同 Loyalsoldier/clash-rules）
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -13335,6 +13335,7 @@ DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com
