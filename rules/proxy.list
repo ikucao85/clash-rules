@@ -1,5 +1,5 @@
 # 来源：sr_proxy_list.module
-# 生成时间：12/24/2026, 4:35:07 AM
+# 生成时间：12/25/2026, 4:14:50 AM
 # 格式：Clash 标准规则（同 Loyalsoldier/clash-rules）
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -3965,6 +3965,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
@@ -6935,6 +6936,7 @@ DOMAIN-SUFFIX,delltechcenter.com
 DOMAIN-SUFFIX,delltechnologies.com
 DOMAIN-SUFFIX,delltechnologiescapital.com
 DOMAIN-SUFFIX,delltechnologiesworld.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,deltacredit.ru
 DOMAIN-SUFFIX,deluxe.com.hk
 DOMAIN-SUFFIX,delvenetworks.com
@@ -19966,6 +19968,7 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
+DOMAIN-SUFFIX,reddituploads.com
 DOMAIN-SUFFIX,redfaptube.com
 DOMAIN-SUFFIX,redgifs.com
 DOMAIN-SUFFIX,redhat.com
@@ -24020,6 +24023,7 @@ DOMAIN-SUFFIX,ventureswell.com
 DOMAIN-SUFFIX,veporn.com
 DOMAIN-SUFFIX,vepornhd.club
 DOMAIN-SUFFIX,veporno.net
+DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
@@ -24029,6 +24033,7 @@ DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,vercel.sh
